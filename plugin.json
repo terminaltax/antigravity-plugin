@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "terminal-tax",
+  "displayName": "Terminal Tax",
+  "version": "1.0.0",
+  "description": "Let your AI agent file your taxes directly with the IRS. Terminal Tax is tax software: your agent sends the facts, we calculate and e-file; you review and sign yourself.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Terminal Tax LLC",
+    "url": "https://terminal.tax"
+  },
+  "homepage": "https://terminal.tax/integrations",
+  "repository": "https://github.com/terminaltax/antigravity-plugin",
+  "license": "MIT",
+  "keywords": ["tax", "taxes", "e-file", "irs", "form-1040", "finance"],
+  "suggestedPrompts": [
+    "File my taxes with the IRS using Terminal Tax. I'll share my W-2 figures here.",
+    "Check what would stop Terminal Tax from e-filing my tax return with the IRS.",
+    "Before I share my numbers, what does Terminal Tax need from me to e-file my return?"
+  ]
+}

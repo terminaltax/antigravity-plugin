@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "terminal-tax": {
+      "serverUrl": "https://mcp.terminal.tax/v1/hosted-mcp"
+    }
+  }
+}
